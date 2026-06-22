@@ -19,8 +19,8 @@ def banner():
     print(f"{GREEN}               MY CUSTOM TERMUX TOOL              {RESET}")
     print(f"{CYAN}=================================================={RESET}")
     print(f"{YELLOW} Author    : Muhammad Ilyas{RESET}")
-    # Aapka asli username 'kingoykingg' yahan add ho gaya hai
-    print(f"{YELLOW} GitHub    : https://github.com/kingoykingg/Old-FB{RESET}")
+    # Aapka bilkul sahi link yahan add ho gaya hai
+    print(f"{YELLOW} GitHub    : https://github.com/zoefoley674-coder/King{RESET}")
     print(f"{CYAN}=================================================={RESET}\n")
 
 def main():
@@ -43,8 +43,7 @@ def main():
             
         elif choice == "2":
             print(f"\n{YELLOW}[*] Aapki repository ka link:{RESET}")
-            # Aapka asli username 'kingoykingg' yahan bhi add ho gaya hai
-            print(f"{CYAN}    https://github.com/kingoykingg/Old-FB{RESET}")
+            print(f"{CYAN}    https://github.com/zoefoley674-coder/King{RESET}")
             input(f"\nMenu mein wapis jaane ke liye Enter dabayein...")
             
         elif choice == "3":
