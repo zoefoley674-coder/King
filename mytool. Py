@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+import os
+import sys
+import time
+
+# Terminal Colors
+GREEN = "\033[92m"
+RED = "\033[91m"
+CYAN = "\033[96m"
+YELLOW = "\033[93m"
+RESET = "\033[0m"
+
+def banner():
+    """Screen clear karke aapka link aur banner show karega"""
+    os.system('clear' if os.name == 'posix' else 'cls')
+    print(f"{CYAN}=================================================={RESET}")
+    print(f"{GREEN}               MY CUSTOM TERMUX TOOL              {RESET}")
+    print(f"{CYAN}=================================================={RESET}")
+    print(f"{YELLOW} Author    : Muhammad Ilyas{RESET}")
+    # Username ki jagah 'king' add kar diya hai
+    print(f"{YELLOW} GitHub    : https://github.com/king/Old-FB{RESET}")
+    print(f"{CYAN}=================================================={RESET}\n")
+
+def main():
+    while True:
+        banner()
+        
+        # Menu Options
+        print(f"{GREEN}[1]{RESET} Run Tool Feature")
+        print(f"{GREEN}[2]{RESET} Visit My GitHub Repository")
+        print(f"{RED}[3]{RESET} Exit / Close")
+        print("")
+        
+        choice = input(f"{CYAN}Option select karein (1-3): {RESET}")
+        
+        if choice == "1":
+            print(f"\n{GREEN}[+] Processing...{RESET}")
+            time.sleep(2)
+            print(f"{GREEN}[+] Task completed successfully!{RESET}")
+            input(f"\nAage barhne ke liye Enter dabayein...")
+            
+        elif choice == "2":
+            print(f"\n{YELLOW}[*] Aapki repository ka link:{RESET}")
+            # Username ki jagah 'king' add kar diya hai
+            print(f"{CYAN}    https://github.com/king/Old-FB{RESET}")
+            input(f"\nMenu mein wapis jaane ke liye Enter dabayein...")
+            
+        elif choice == "3":
+            print(f"\n{RED}[-] Allah Hafiz!{RESET}\n")
+            sys.exit()
+            
+        else:
+            print(f"\n{RED}[!] Galat option! Dobara try karein.{RESET}")
+            time.sleep(2)
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        print(f"\n\n{RED}[-] Script band ho gayi.{RESET}\n")
+        sys.exit()
